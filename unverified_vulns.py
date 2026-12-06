@@ -3,8 +3,7 @@ import random
 import requests
 import yaml
 
-# The AI will find these, but your regex engine doesn't have rules for them yet, so they will be UNVERIFIED.
-# This forces the Risk Engine to output REVIEW.
+
 
 def get_weak_random():
     # VULNERABILITY: Insecure Randomness (no regex rule)
