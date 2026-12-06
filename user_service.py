@@ -12,7 +12,7 @@ def get_user(username):
     result = cursor.fetchone()
 
     connection.close()
-    return result
+   
 
 
 def calculate_discount(price, discount):
